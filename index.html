@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hisaab — Split Bills Calmly, Track Spending &amp; Settle Fairly</title>
+    <meta
+      name="description"
+      content="Hisaab is a soft, modern personal expense tracker and group bill-splitting app built for India with integer-paise accuracy, verified settlements, and visual analytics."
+    />
+    <meta name="theme-color" content="#6741C8" />
+    <link rel="icon" type="image/png" href="./assets/images/hisaab_logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+    <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" aria-label="Hisaab Home">
+          <img src="./assets/images/hisaab_logo.png" alt="Hisaab Logo" />
+          <span>Hisaab</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#features">Features</a>
+          <a href="#demos">Live Demos</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            href="./downloads/hisaab.apk"
+            download="Hisaab-v1.0.0.apk"
+            class="btn btn-primary btn-sm js-download-btn"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download App
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-label="Toggle menu"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer">
+        <a href="#features" class="mobile-nav-link">Features</a>
+        <a href="#demos" class="mobile-nav-link">Live Demos</a>
+        <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+        <a
+          href="./downloads/hisaab.apk"
+          download="Hisaab-v1.0.0.apk"
+          class="btn btn-primary js-download-btn"
+        >
+          Download App
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="pill">
+              <span class="pill-dot"></span>
+              Built for India · Exact Paisa Precision
+            </span>
+
+            <h1>
+              Split bills cleanly, track spending &amp;
+              <span class="accent">settle calmly.</span>
+            </h1>
+
+            <p class="hero-subtitle">
+              From weekend trips and flatmates to daily chai and groceries—Hisaab keeps
+              your personal ledger and group balances crystal clear with verified
+              settlements and zero rounding drift.
+            </p>
+
+            <div class="hero-cta-row">
+              <a
+                href="./downloads/hisaab.apk"
+                download="Hisaab-v1.0.0.apk"
+                class="btn btn-primary btn-lg js-download-btn"
+                id="hero-download-btn"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Download App
+              </a>
+
+              <a href="#demos" class="btn btn-secondary btn-lg">
+                Watch Animated Demos
+              </a>
+            </div>
+
+            <div class="download-meta">
+              <span class="check-chip">✓ Direct Android APK</span>
+              <span class="js-apk-meta">v1.0.0 · 19.3 MB · Android (arm64-v8a)</span>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-card">
+                <strong>4 Split Modes</strong>
+                <span>Equal, Exact, % &amp; Shares</span>
+              </div>
+              <div class="stat-card">
+                <strong>₹0.00 Drift</strong>
+                <span>Integer-paise accuracy</span>
+              </div>
+              <div class="stat-card">
+                <strong>2-Step Trust</strong>
+                <span>Recipient-verified settle</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <img
+                src="./assets/images/hero-showcase.jpg"
+                alt="Hisaab smartphone mockup showing royal-violet balance card, split summary, and settled amount"
+              />
+            </div>
+            <div class="hero-float-chip hero-chip-top">
+              <span>📱 Find friends by 10-digit phone</span>
+            </div>
+            <div class="hero-float-chip hero-chip-bottom">
+              <span>✓ Settlement confirmed (+₹1,200)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visual Feature Showcase (Pictures + Cards) -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="pill">EVERYTHING YOU NEED</span>
+            <h2>Designed for roommates, trips, and everyday cashflow</h2>
+            <p>
+              Thoughtful details remove awkward money chats and keep every group ledger
+              balanced to the exact paisa.
+            </p>
+          </div>
+
+          <div class="story-stack">
+            <article class="story-row reveal">
+              <div class="story-media">
+                <img
+                  src="./assets/images/feature-groups-split.jpg"
+                  alt="Illustration showing friends splitting a rupee expense equally and adding members via mobile phone"
+                />
+              </div>
+              <div class="story-content">
+                <span class="pill">GROUPS &amp; SPLITTING</span>
+                <h3>Find friends by phone number and split any way you like</h3>
+                <p>
+                  Skip manual contacts—search registered Hisaab users directly by their
+                  10-digit mobile number or share secure single-use invite links.
+                </p>
+                <ul class="checklist">
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>4 flexible split modes: Equal, Exact amounts, Percentages, and Shares</span>
+                  </li>
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Multiple-payer bills handled cleanly in one transaction</span>
+                  </li>
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Smart debt simplification reduces cross-member transfers</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="story-row reverse reveal">
+              <div class="story-media">
+                <img
+                  src="./assets/images/feature-analytics.jpg"
+                  alt="Illustration showing donut breakdown chart, 6-month trend bars, and rupee cashflow card"
+                />
+              </div>
+              <div class="story-content">
+                <span class="pill">HOME DASHBOARD &amp; REPORTS</span>
+                <h3>Clear cashflow totals with zero double-counting</h3>
+                <p>
+                  Your Home tab blends personal spending with real group payouts—counting
+                  actual paid expenses once and incoming confirmed settlements as income.
+                </p>
+                <ul class="checklist">
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Category spending donut chart &amp; 6-month income vs. expense trends</span>
+                  </li>
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Filter group reports by All time, This month, Last 30 days, or Custom dates</span>
+                  </li>
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>One-tap CSV &amp; full JSON exports anytime for your records</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9" />
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                </svg>
+              </div>
+              <h3>3-Tap Personal Ledger</h3>
+              <p>
+                Log daily expenses and income fast with built-in or custom categories,
+                instant search, and kind filters.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <h3>Verified Settlements</h3>
+              <p>
+                Payers send a settlement request, and only the receiver can confirm or reject
+                receipt before balances change.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3>Full Owner Controls</h3>
+              <p>
+                Group owners can promote admins, transfer ownership, remove any member,
+                or delete groups cleanly anytime.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                  <line x1="12" x2="12.01" y1="18" y2="18" />
+                </svg>
+              </div>
+              <h3>Phone &amp; Email Sign-In</h3>
+              <p>
+                Sign in effortlessly using either your 10-digit phone number or email
+                address, backed by OTP password recovery.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                </svg>
+              </div>
+              <h3>Actionable Notifications</h3>
+              <p>
+                Get instant alerts for expense updates, gentle balance reminders, and
+                1-tap settlement confirm/reject cards.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                </svg>
+              </div>
+              <h3>Instant Cache &amp; Demo Mode</h3>
+              <p>
+                Explore the entire app offline with realistic Demo Data or sign in with
+                real-time cloud sync and fast local caching.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated GIF Walkthroughs -->
+      <section class="section demos-section" id="demos">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="pill">ANIMATED PRODUCT WALKTHROUGHS</span>
+            <h2>See Hisaab flows in motion</h2>
+            <p>
+              Tap any workflow below to inspect how bill splitting, settlement confirmation,
+              and monthly cashflow analytics work in the app.
+            </p>
+          </div>
+
+          <div class="demo-tabs" role="tablist" aria-label="Feature demo selector">
+            <button type="button" class="demo-tab active" data-demo="split" role="tab" aria-selected="true">
+              4 Split Modes
+            </button>
+            <button type="button" class="demo-tab" data-demo="settlement" role="tab" aria-selected="false">
+              Verified Settlement
+            </button>
+            <button type="button" class="demo-tab" data-demo="analytics" role="tab" aria-selected="false">
+              Home Cashflow &amp; Charts
+            </button>
+          </div>
+
+          <div class="demo-spotlight reveal" id="demo-spotlight">
+            <div class="demo-gif-frame">
+              <img
+                id="spotlight-gif"
+                src="./assets/gifs/split-modes-demo.gif"
+                alt="Animated demo showing Equal, Exact, Percentage, and Shares expense split modes in Hisaab"
+              />
+            </div>
+            <div class="demo-spotlight-copy">
+              <span class="pill" id="spotlight-badge">EXACT PAISE ENGINE</span>
+              <h3 id="spotlight-title">Switch seamlessly across Equal, Exact, % &amp; Shares</h3>
+              <p id="spotlight-desc">
+                Every rupee is stored in integer paise so uneven amounts—like ₹1,000.01 split
+                50/30/20—distribute fairly down to the last paisa with ₹0.00 rounding drift.
+              </p>
+              <a
+                href="./downloads/hisaab.apk"
+                download="Hisaab-v1.0.0.apk"
+                class="btn btn-primary js-download-btn"
+              >
+                Download App &amp; Try Now
+              </a>
+            </div>
+          </div>
+
+          <div class="gif-gallery">
+            <div class="gif-card active-card" data-demo="split">
+              <div class="gif-card-thumb">
+                <img src="./assets/gifs/split-modes-demo.gif" alt="Split modes animated preview" />
+              </div>
+              <div class="gif-card-body">
+                <h4>Fair Group Splits</h4>
+                <p>Equal, Exact, %, or Shares plus multi-payer bills.</p>
+              </div>
+            </div>
+
+            <div class="gif-card" data-demo="settlement">
+              <div class="gif-card-thumb">
+                <img src="./assets/gifs/settlement-confirm.gif" alt="Settlement confirmation workflow animated preview" />
+              </div>
+              <div class="gif-card-body">
+                <h4>Recipient-Verified Settle</h4>
+                <p>Sender requests, receiver confirms or rejects receipt.</p>
+              </div>
+            </div>
+
+            <div class="gif-card" data-demo="analytics">
+              <div class="gif-card-thumb">
+                <img src="./assets/gifs/cashflow-analytics.gif" alt="Home analytics animated preview" />
+              </div>
+              <div class="gif-card-body">
+                <h4>Live Cashflow Insights</h4>
+                <p>Category donut charts, 6-month trends &amp; CSV exports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works -->
+      <section class="section" id="how-it-works">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="pill">GET STARTED IN 1 MINUTE</span>
+            <h2>Three simple steps to clutter-free shared expenses</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card reveal">
+              <span class="step-num">1</span>
+              <h3>Download &amp; Create Account</h3>
+              <p>
+                Tap <strong>Download App</strong> to get the Android APK, install it, and
+                register with your email and 10-digit mobile number.
+              </p>
+            </div>
+            <div class="step-card reveal">
+              <span class="step-num">2</span>
+              <h3>Add Friends &amp; Split Bills</h3>
+              <p>
+                Search friends by phone number or send a group invite link, then record bills
+                with Equal, Exact, %, or Shares splits.
+              </p>
+            </div>
+            <div class="step-card reveal">
+              <span class="step-num">3</span>
+              <h3>Confirm &amp; Stay Settled</h3>
+              <p>
+                Send a settlement request when you pay someone back—balances update
+                automatically as soon as they confirm receipt.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final Download CTA -->
+      <section class="section" id="download">
+        <div class="container">
+          <div class="download-banner reveal">
+            <img
+              src="./assets/images/hisaab_logo.png"
+              alt="Hisaab app icon"
+              class="download-logo"
+            />
+            <h2>Ready to simplify every Hisaab?</h2>
+            <p>
+              Download the Android app right now—no ads, clean lavender design, and
+              rock-solid balance math.
+            </p>
+
+            <a
+              href="./downloads/hisaab.apk"
+              download="Hisaab-v1.0.0.apk"
+              class="btn btn-white btn-lg js-download-btn"
+              id="cta-download-btn"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download App (<span class="js-apk-version">v1.0.0</span>)
+            </a>
+
+            <div class="install-notes">
+              <div class="install-step">
+                <strong>1. Tap Download App</strong>
+                Downloads <span class="js-apk-meta-short">Hisaab-v1.0.0.apk (19.3 MB)</span> directly to your Android phone.
+              </div>
+              <div class="install-step">
+                <strong>2. Open the APK file</strong>
+                If Android asks once, allow “Install unknown apps” for your browser.
+              </div>
+              <div class="install-step">
+                <strong>3. Sign Up or Try Demo</strong>
+                Create your account with phone &amp; email, or explore Demo Mode offline.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="pill">FAQ</span>
+            <h2>Common questions</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-question">
+                <span>How do group settlements work in Hisaab?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                When Person A owes Person B money, Person A opens Balances → Send settlement
+                and submits a payment confirmation request. Person B gets a notification and
+                taps Confirm Settlement or Reject—only Person B can confirm receipt.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Are group settlement repayments double-counted in Home expenses?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                Never. Home Total Expenses only counts actual paid bills once, while confirmed
+                incoming settlements add to the receiver’s Total Income. Pending or rejected
+                requests never affect totals.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Can I try the app before creating an account?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! Open Hisaab and tap “Continue with Demo Data” on the welcome screen to
+                test personal entries, group splits, charts, and settlements offline right away.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Which Android devices support this APK?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                The direct APK is built for arm64-v8a Android devices (Android 7.0+—covering
+                virtually all modern smartphones) and keeps the download lightweight at ~19.3 MB.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="#top" class="brand">
+          <img src="./assets/images/hisaab_logo.png" alt="Hisaab Logo" />
+          <span>Hisaab</span>
+        </a>
+        <span>Soft, exact-paisa expense tracking &amp; group splitting.</span>
+        <span>Built with Flutter &amp; Express + MongoDB</span>
+      </div>
+    </footer>
+
+    <!-- Download feedback toast -->
+    <div class="toast" id="download-toast" role="status" aria-live="polite">
+      <span class="toast-badge">✓</span>
+      <div>
+        <strong>Downloading Hisaab APK</strong>
+        <div id="download-toast-text" style="font-size: 0.86rem; opacity: 0.86; margin-top: 2px;">
+          Open the downloaded file on Android to install.
+        </div>
+      </div>
+    </div>
+
+    <script src="./config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
