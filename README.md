@@ -10,7 +10,7 @@ Static, responsive product landing page for the **Hisaab** personal finance & gr
 - `config.js` — Central APK download URL, version, and size configuration
 - `assets/images/` — App logo + promotional product illustrations
 - `assets/gifs/` — Animated UI feature walkthrough GIFs (`split-modes-demo.gif`, `settlement-confirm.gif`, `cashflow-analytics.gif`)
-- `downloads/hisaab.apk` — Android release APK (`arm64-v8a`, ~20.6 MB) served directly when users click **Download App**
+- `downloads/hisaab.apk` — Android release APK (`arm64-v8a`, ~23.0 MB) served directly when users click **Download App**
 
 ## Preview Locally
 

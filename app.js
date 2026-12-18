@@ -4,7 +4,7 @@
   const cfg = window.HISAAB_CONFIG || {
     appName: "Hisaab",
     version: "v1.0.0",
-    apkSizeLabel: "19.3 MB · Android (arm64-v8a)",
+    apkSizeLabel: "23.0 MB · Android (arm64-v8a)",
     downloadUrl: "./downloads/hisaab.apk",
     downloadFileName: "Hisaab-v1.0.0.apk",
   };
