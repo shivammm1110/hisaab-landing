@@ -30,7 +30,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=1.0.0-b5" />
+    <link rel="stylesheet" href="./styles.css?v=1.0.0-b5-2" />
   </head>
   <body>
     <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
@@ -118,9 +118,9 @@
             </h1>
 
             <p class="hero-subtitle">
-              From weekend trips and flatmates to daily chai and groceries—Hisaab keeps
-              your personal ledger and group balances crystal clear with verified
-              settlements and zero rounding drift.
+              From weekend trips and flatmates to <strong>1-to-1 money sharing</strong> and
+              daily chai—Hisaab keeps your personal ledger, direct friend splits, and group
+              balances crystal clear with verified settlements and zero rounding drift.
             </p>
 
             <div class="hero-cta-row">
@@ -150,16 +150,16 @@
 
             <div class="hero-stats">
               <div class="stat-card">
+                <strong>1-to-1 &amp; Groups</strong>
+                <span>Direct friend &amp; trip splits</span>
+              </div>
+              <div class="stat-card">
                 <strong>4 Split Modes</strong>
                 <span>Equal, Exact, % &amp; Shares</span>
               </div>
               <div class="stat-card">
                 <strong>₹0.00 Drift</strong>
                 <span>Integer-paise accuracy</span>
-              </div>
-              <div class="stat-card">
-                <strong>2-Step Trust</strong>
-                <span>Recipient-verified settle</span>
               </div>
             </div>
           </div>
@@ -194,6 +194,74 @@
           </div>
 
           <div class="story-stack">
+            <article class="story-row reveal" id="direct-sharing">
+              <div class="story-media direct-mockup" aria-label="Preview of 1-to-1 direct money sharing in Hisaab">
+                <div class="direct-mockup-header">
+                  <div class="direct-peer">
+                    <span class="direct-avatar">R</span>
+                    <div>
+                      <strong>Rahul Verma</strong>
+                      <span>1-to-1 Split · +91 ••••• 48210</span>
+                    </div>
+                  </div>
+                  <span class="direct-balance-pill">You get ₹650</span>
+                </div>
+
+                <div class="direct-item">
+                  <div class="direct-item-left">
+                    <strong>Dinner at Spice Route <span class="direct-edited-tag">Edited</span></strong>
+                    <span>You paid ₹1,300 · Split equally</span>
+                  </div>
+                  <span class="direct-amount positive">+₹650.00</span>
+                </div>
+
+                <div class="direct-item">
+                  <div class="direct-item-left">
+                    <strong>Movie tickets</strong>
+                    <span>Rahul paid ₹600 · Exact split</span>
+                  </div>
+                  <span class="direct-amount">−₹300.00</span>
+                </div>
+
+                <div class="direct-item">
+                  <div class="direct-item-left">
+                    <strong>Settlement request</strong>
+                    <span>Rahul → You · Waiting confirmation</span>
+                  </div>
+                  <span class="direct-amount positive">₹300.00</span>
+                </div>
+
+                <div class="direct-footer-row">
+                  <span class="direct-chip">✓ No group needed</span>
+                  <span class="direct-chip">🔔 1-tap Accept / Reject</span>
+                </div>
+              </div>
+
+              <div class="story-content">
+                <span class="pill">NEW · 1-TO-1 MONEY SHARING</span>
+                <h3>Share &amp; track money directly with one friend—no group needed</h3>
+                <p>
+                  Lending, borrowing, coffee runs, or splitting cab fares with one person?
+                  Open the unified <strong>Shared</strong> tab and start a direct 1-to-1
+                  ledger using their 10-digit mobile number—even if they haven’t joined yet.
+                </p>
+                <ul class="checklist">
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Dedicated 1-to-1 view—any 2-person group is auto-classified cleanly</span>
+                  </li>
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Works for guest friends by phone &amp; auto-links when they verify</span>
+                  </li>
+                  <li>
+                    <span class="check-icon">✓</span>
+                    <span>Full edit history (<strong>Edited</strong> badge) &amp; recipient-verified settlements with reason</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
             <article class="story-row reveal">
               <div class="story-media">
                 <img
@@ -619,8 +687,8 @@
 
               <div class="release-actions">
                 <a
-                  href="./downloads/hisaab.apk"
-                  download="Hisaab-v1.0.0.apk"
+                  href="./downloads/hisaab.apk?v=1.0.0-b5"
+                  download="Hisaab-v1.0.0-b5.apk"
                   class="btn btn-primary js-download-btn"
                 >
                   Download <span class="js-apk-version-full">v1.0.0 (Build 5)</span>
@@ -651,10 +719,11 @@
             </div>
             <div class="step-card reveal">
               <span class="step-num">2</span>
-              <h3>Add Friends &amp; Split Bills</h3>
+              <h3>Share 1-to-1 or Split Group Bills</h3>
               <p>
-                Search friends by phone number or send a group invite link, then record bills
-                with Equal, Exact, %, or Shares splits.
+                Start a direct <strong>1-to-1 split</strong> with one friend or create a
+                group via phone number or invite link—then record bills with Equal, Exact,
+                %, or Shares splits.
               </p>
             </div>
             <div class="step-card reveal">
@@ -726,6 +795,19 @@
 
           <div class="faq-list">
             <div class="faq-item open">
+              <button type="button" class="faq-question">
+                <span>Can I share money 1-to-1 with a friend without creating a group?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! Open the <strong>Shared</strong> tab and start a direct 1-to-1 split
+                using your friend’s 10-digit phone number—even if they aren’t on Hisaab yet.
+                You get a running balance, full edit history, gentle reminders, and verified
+                settlements.
+              </div>
+            </div>
+
+            <div class="faq-item">
               <button type="button" class="faq-question">
                 <span>How do group settlements work in Hisaab?</span>
                 <span class="faq-plus">+</span>

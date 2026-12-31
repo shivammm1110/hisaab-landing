@@ -1164,3 +1164,128 @@ a {
     padding: 1.35rem;
   }
 }
+
+/* 1-to-1 Direct Sharing Mockup Card */
+.direct-mockup {
+  padding: 1.4rem;
+  background: linear-gradient(155deg, #f3edff 0%, #e7dcff 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.direct-mockup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.direct-peer {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.direct-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, var(--primary) 0%, #8b67ea 100%);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.direct-peer strong {
+  display: block;
+  font-size: 0.96rem;
+  line-height: 1.2;
+}
+
+.direct-peer span {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.direct-balance-pill {
+  padding: 0.34rem 0.78rem;
+  border-radius: 999px;
+  background: var(--positive-bg);
+  color: var(--positive);
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.direct-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 0.82rem 1rem;
+}
+
+.direct-item-left strong {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+}
+
+.direct-item-left span {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.direct-edited-tag {
+  display: inline-flex;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--secondary);
+  color: var(--primary-dark);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.direct-amount {
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.direct-amount.positive {
+  color: var(--positive);
+}
+
+.direct-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  padding: 0 0.2rem;
+}
+
+.direct-chip {
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--border);
+}
