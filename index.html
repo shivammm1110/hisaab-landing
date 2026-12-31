@@ -261,14 +261,31 @@
             <div class="feature-card reveal">
               <div class="feature-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 20h9" />
-                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                  <path d="M9 10h6" />
+                  <path d="M9 14h4" />
                 </svg>
               </div>
-              <h3>Guest Members &amp; 1-to-1 Splits</h3>
+              <h3>Personal Ledger &amp; Custom Categories</h3>
               <p>
-                Split bills in groups or 1-to-1 chats. Add friends by 10-digit phone even
-                before they sign up—their ledger auto-links once they verify.
+                Log income and expenses in seconds with custom icons, colors, archive/restore
+                support, undo for deleted entries, and instant search &amp; filters.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3>1-to-1 Splits &amp; Guest Members</h3>
+              <p>
+                Unified Shared tab for groups and direct 2-person splits. Add friends by
+                10-digit phone before signup, set private nicknames, and auto-link on verify.
               </p>
             </div>
 
@@ -279,23 +296,38 @@
                   <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
                 </svg>
               </div>
-              <h3>Expense Edit History</h3>
+              <h3>Expense Edit History &amp; Activity Log</h3>
               <p>
-                Every change to a shared or 1-to-1 expense is tracked with clear Edited
-                badges and field-level history so everyone stays aligned.
+                Every shared or 1-to-1 edit shows a clear Edited badge with field-level
+                before/after history and a filterable group activity feed.
               </p>
             </div>
 
             <div class="feature-card reveal">
               <div class="feature-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="20 6 9 17 4 12" />
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
                 </svg>
               </div>
-              <h3>Verified Settlements</h3>
+              <h3>Verified Settlements with Reason</h3>
               <p>
                 Payers send a settlement request, and only the receiver can accept or reject
                 (with an optional reason) before balances update.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>Owner Controls &amp; Read-Only History</h3>
+              <p>
+                Promote admins, transfer ownership, remove members, or delete groups—other
+                members keep read-only access to past balances and can leave cleanly.
               </p>
             </div>
 
@@ -306,10 +338,10 @@
                   <line x1="12" x2="12.01" y1="18" y2="18" />
                 </svg>
               </div>
-              <h3>Phone &amp; Email Sign-In</h3>
+              <h3>Phone/Email Auth &amp; Session Control</h3>
               <p>
-                Sign in with your 10-digit phone or email, stay signed in with automatic
-                session refresh, and reset passwords via OTP anytime.
+                Sign in with phone or email, reset passwords via OTP, stay logged in with
+                auto-refresh tokens, and view or revoke active sessions anytime.
               </p>
             </div>
 
@@ -320,23 +352,82 @@
                   <path d="M13.73 21a2 2 0 0 1-3.46 0" />
                 </svg>
               </div>
-              <h3>Live Real-Time Notifications</h3>
+              <h3>Live Alerts &amp; Payment Reminders</h3>
               <p>
-                Instant SSE updates with an unread indicator dot, gentle balance reminders,
-                and 1-tap settlement confirm/reject actions.
+                Real-time SSE notifications with an unread indicator dot, gentle balance
+                reminders, and 1-tap settlement confirm/reject cards.
               </p>
             </div>
 
             <div class="feature-card reveal">
               <div class="feature-icon" aria-hidden="true">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                  <path d="M21 3v5h-5" />
+                  <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+                  <path d="M8 16H3v5" />
                 </svg>
               </div>
-              <h3>Fast Offline Cache &amp; Demo Mode</h3>
+              <h3>Zero-Duplicate Safe Writes</h3>
               <p>
-                Instant Hive local caching, virtualized scrolling, and debounced search—plus
-                a built-in offline Demo Mode to explore before signing up.
+                Idempotent requests and atomic database transactions prevent double entries
+                even on double-taps or unstable mobile networks.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                </svg>
+              </div>
+              <h3>Light, Dark &amp; System Themes</h3>
+              <p>
+                Switch cleanly between soft lavender Light mode, Dark mode, or System
+                theme, plus multi-timezone support for accurate dates.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <h3>Hive Cache &amp; Smooth Scrolling</h3>
+              <p>
+                Instant local Hive binary caching, background JSON decoding, virtualized
+                lists, scoped rebuilds, and debounced search keep every tab snappy.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </div>
+              <h3>CSV/JSON Export &amp; Privacy Erase</h3>
+              <p>
+                Export personal or group ledgers anytime. Deleting your account wipes your
+                personal data while keeping shared balances accurate under “Deleted user”.
+              </p>
+            </div>
+
+            <div class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 16.2A4.5 4.5 0 0 0 17.5 8h-1.8A7 7 0 1 0 4 14.9" />
+                  <path d="M12 12v9" />
+                  <path d="m16 16-4-4-4 4" />
+                </svg>
+              </div>
+              <h3>Shorebird OTA &amp; Demo Mode</h3>
+              <p>
+                Try the full app offline with Demo Data before registering, and receive
+                automatic background Dart/UI updates without reinstalling the APK.
               </p>
             </div>
           </div>
@@ -666,6 +757,30 @@
               <div class="faq-answer">
                 Yes! Open Hisaab and tap “Continue with Demo Data” on the welcome screen to
                 test personal entries, group splits, charts, and settlements offline right away.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>What happens if a group owner deletes a group?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                Other members never lose their records—the group switches to a read-only
+                state so everyone can still view past expenses, balances, and reports, and
+                leave cleanly whenever they choose.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question">
+                <span>Do I have to reinstall the APK for every update?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-answer">
+                No. Hisaab includes Shorebird Over-The-Air (OTA) updates, so Dart and UI
+                improvements download automatically in the background and apply on restart.
+                You only need a new APK when major native/Android features change.
               </div>
             </div>
 
