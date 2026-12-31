@@ -10,11 +10,20 @@
         },
         {
           "key": "Content-Disposition",
-          "value": "attachment; filename=\"Hisaab-v1.0.0.apk\""
+          "value": "attachment; filename=\"Hisaab-v1.0.0-b5.apk\""
         },
         {
           "key": "Cache-Control",
-          "value": "public, max-age=3600"
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(config\\.js|app\\.js|styles\\.css)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
         }
       ]
     }

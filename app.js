@@ -7,8 +7,8 @@
     buildNumber: 5,
     releaseDate: "December 31, 2026",
     apkSizeLabel: "23.2 MB · Android (arm64-v8a)",
-    downloadUrl: "./downloads/hisaab.apk",
-    downloadFileName: "Hisaab-v1.0.0.apk",
+    downloadUrl: "./downloads/hisaab.apk?v=1.0.0-b5",
+    downloadFileName: "Hisaab-v1.0.0-b5.apk",
     minAndroidVersion: "Android 7.0+",
     sha256: "",
   };
