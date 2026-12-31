@@ -4,10 +4,19 @@
   const cfg = window.HISAAB_CONFIG || {
     appName: "Hisaab",
     version: "v1.0.0",
-    apkSizeLabel: "23.0 MB · Android (arm64-v8a)",
+    buildNumber: 5,
+    releaseDate: "December 31, 2026",
+    apkSizeLabel: "23.2 MB · Android (arm64-v8a)",
     downloadUrl: "./downloads/hisaab.apk",
     downloadFileName: "Hisaab-v1.0.0.apk",
+    minAndroidVersion: "Android 7.0+",
+    sha256: "",
   };
+
+  const versionWithBuild = cfg.buildNumber
+    ? `${cfg.version} (Build ${cfg.buildNumber})`
+    : cfg.version;
+  const sizeOnly = cfg.apkSizeLabel.split("·")[0].trim();
 
   // Wire all Download App buttons cleanly from config.js
   const downloadBtns = document.querySelectorAll(".js-download-btn");
@@ -15,9 +24,11 @@
   const toastText = document.getElementById("download-toast-text");
   let toastTimer = null;
 
-  function showDownloadToast() {
+  function showDownloadToast(title, message) {
     if (!toast || !toastText) return;
-    toastText.textContent = `${cfg.downloadFileName} (${cfg.apkSizeLabel}) started downloading.`;
+    const toastTitle = toast.querySelector("strong");
+    if (toastTitle) toastTitle.textContent = title;
+    toastText.textContent = message;
     toast.classList.add("show");
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
@@ -29,19 +40,60 @@
     btn.setAttribute("href", cfg.downloadUrl);
     btn.setAttribute("download", cfg.downloadFileName);
     btn.addEventListener("click", () => {
-      showDownloadToast();
+      showDownloadToast(
+        "Downloading Hisaab APK",
+        `${cfg.downloadFileName} (${versionWithBuild}, ${sizeOnly}) started downloading.`
+      );
     });
   });
 
   document.querySelectorAll(".js-apk-meta").forEach((el) => {
-    el.textContent = `${cfg.version} · ${cfg.apkSizeLabel}`;
+    el.textContent = `${versionWithBuild} · ${cfg.apkSizeLabel}`;
   });
   document.querySelectorAll(".js-apk-version").forEach((el) => {
     el.textContent = cfg.version;
   });
-  document.querySelectorAll(".js-apk-meta-short").forEach((el) => {
-    el.textContent = `${cfg.downloadFileName} (${cfg.apkSizeLabel.split("·")[0].trim()})`;
+  document.querySelectorAll(".js-apk-version-full").forEach((el) => {
+    el.textContent = versionWithBuild;
   });
+  document.querySelectorAll(".js-release-pill").forEach((el) => {
+    el.textContent = cfg.buildNumber
+      ? `${cfg.version} · Build ${cfg.buildNumber}`
+      : cfg.version;
+  });
+  document.querySelectorAll(".js-apk-meta-short").forEach((el) => {
+    el.textContent = `${cfg.downloadFileName} (${sizeOnly})`;
+  });
+  document.querySelectorAll(".js-apk-size-only").forEach((el) => {
+    el.textContent = sizeOnly;
+  });
+  document.querySelectorAll(".js-release-date").forEach((el) => {
+    if (cfg.releaseDate) el.textContent = cfg.releaseDate;
+  });
+  document.querySelectorAll(".js-min-android").forEach((el) => {
+    if (cfg.minAndroidVersion) el.textContent = cfg.minAndroidVersion;
+  });
+  document.querySelectorAll(".js-apk-sha256").forEach((el) => {
+    el.textContent = cfg.sha256 || "Not provided";
+  });
+
+  // Copy SHA-256 checksum helper
+  const copyShaBtn = document.getElementById("copy-sha256-btn");
+  if (copyShaBtn && cfg.sha256) {
+    copyShaBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(cfg.sha256);
+        const orig = copyShaBtn.textContent;
+        copyShaBtn.textContent = "Copied!";
+        showDownloadToast("Checksum copied", "SHA-256 hash copied to clipboard.");
+        setTimeout(() => {
+          copyShaBtn.textContent = orig;
+        }, 2000);
+      } catch {
+        showDownloadToast("Copy failed", "Select the SHA-256 text to copy manually.");
+      }
+    });
+  }
 
   // Mobile navigation drawer
   const menuBtn = document.getElementById("mobile-menu-btn");
